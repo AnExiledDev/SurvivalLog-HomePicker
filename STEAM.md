@@ -1,5 +1,5 @@
-Title: Lighthouse Home (BepInEx mod)
-Preview: images/lighthouse-home-steam.png
+Title: Home Picker (BepInEx mod)
+Preview: images/home-picker-steam.png
 Required items: Exiled's Toolkit (3857695440) and Mod Manager (3857707463).
 
 Description (Steam BBCode):
@@ -15,28 +15,29 @@ Description (Steam BBCode):
 [*]Made for Survival Log 1.3.26018. A game update can break it until the mod is updated.[/*]
 [/list]
 
-Live at the lighthouse in a normal run. You can normally live there only in its challenge. This mod makes it a home like the others, with the normal events, quests, visitors and endings.
+Pick your survivor, then pick the home they live in: any of the four survivors' homes or the lighthouse. It stays a normal run, in story or endless mode.
 
 [h2]Features[/h2]
 [list]
-[*][b]Pick your home on the character screen:[/b] Own home or Lighthouse. Own home is always picked first.[/*]
-[*][b]Story and endless,[/b] with any of the four characters.[/*]
-[*][b]No challenge rules:[/b] no 50 day goal and no station to repair.[/*]
-[*][b]Each character's own things:[/b] the furniture their events need is set up there.[/*]
-[*][b]23 trap spots[/b] indoors, in the yard, on the terrace and in the basement.[/*]
+[*][b]Pick your home after your survivor:[/b] a second step on the character screen, with a picture of each home.[/*]
+[*][b]Five homes:[/b] the four survivors' homes and the lighthouse. All four survivors can live in any of them.[/*]
+[*][b]Story and endless,[/b] with the normal events, quests, visitors and endings.[/*]
+[*][b]The lighthouse without its challenge:[/b] no 50 day goal and no station to repair. The mod adds 23 trap spots there.[/*]
+[*][b]Your survivor's own things:[/b] the furniture their events need is set up in the new home.[/*]
+[*][b]The house's quests:[/b] whoever lives there gets the quests and keys that open its rooms, floors and yard.[/*]
 [/list]
 
-A run you already have can't move to the lighthouse. In story mode, a character's very first life still plays in their own home. Many event texts still mention the street or the neighbors across from you.
+A run you already have can't move. The tutorial of a story run plays in its usual place, and you move in when it ends. You don't see the neighbors walking around outside in a picked home, and many event texts describe the survivor's own home.
 
 [h2]What it touches[/h2]
-Nothing outside the game folder, no internet. It marks the saves that live at the lighthouse. Your other saves don't change.
+Nothing outside the game folder, no internet. It marks the saves that live in a picked home. Your other saves don't change.
 
 [h2]Uninstall[/h2]
-Turn on UninstallPrep, load each lighthouse save and save it, then quit and delete LighthouseHome.dll from BepInEx\plugins. Those saves then load as the lighthouse challenge. If you skip this, they load in the character's own home with the lighthouse's furniture.
+Turn on UninstallPrep, load each save with a picked home and save it, then quit and delete HomePicker.dll from BepInEx\plugins. A lighthouse save then loads as the lighthouse challenge, and a save in another survivor's home goes on as that survivor. If you skip this, they load in the survivor's own home with the other home's furniture.
 
 [h2]Links[/h2]
-[url=https://github.com/AnExiledDev/SurvivalLog-LighthouseHome]Source code (MIT)[/url] | [url=https://discord.gg/pDrQtqbZgb]Modding Discord[/url]
-For bugs, send BepInEx\LogOutput.log and BepInEx\lighthouse-home.log.
+[url=https://github.com/AnExiledDev/SurvivalLog-HomePicker]Source code (MIT)[/url] | [url=https://discord.gg/pDrQtqbZgb]Modding Discord[/url]
+For bugs, send BepInEx\LogOutput.log and BepInEx\home-picker.log.
 
 [hr][/hr]
 [h2]简体中文[/h2]
@@ -48,21 +49,22 @@ For bugs, send BepInEx\LogOutput.log and BepInEx\lighthouse-home.log.
 [*]适用于 Survival Log 1.3.26018。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [/list]
 
-普通游戏也能住在灯塔。平时只有灯塔挑战才能住在那里，这个模组让灯塔和其他住处一样，事件、任务、访客和结局都照常出现。
+先选幸存者，再选住处：四位幸存者的家和灯塔都可以选。剧情和无尽模式都能用，玩的仍是普通的一局。
 
 [h2]主要功能[/h2]
 [list]
-[*][b]在选角色界面选住处：[/b]「自己家」或「灯塔」，默认总是「自己家」。[/*]
-[*][b]剧情和无尽模式都可以，[/b]四个角色都能选。[/*]
-[*][b]没有挑战规则：[/b]没有 50 天目标，也不用修信号基站。[/*]
-[*][b]角色自己的东西：[/b]角色事件要用的家具都摆在灯塔里。[/*]
-[*][b]23 个陷阱位置，[/b]分布在室内、院子、露台和地下室。[/*]
+[*][b]先选幸存者，再选住处：[/b]选角色界面多出一步，每个住处都有图片。[/*]
+[*][b]五个住处：[/b]四位幸存者的家和灯塔，四位幸存者都能住。[/*]
+[*][b]剧情和无尽模式都可以，[/b]事件、任务、访客和结局都照常出现。[/*]
+[*][b]没有挑战的灯塔：[/b]没有 50 天目标，也不用修信号基站，还加了 23 个陷阱位置。[/*]
+[*][b]带上自己的东西：[/b]角色事件要用的家具都会摆进新住处。[/*]
+[*][b]住处的任务：[/b]谁住在那里，谁就能接到开放房间、楼层和院子的任务，并拿到钥匙。[/*]
 [/list]
 
-已有的存档不能搬到灯塔。剧情模式里，每个角色的第一条命仍在自己家度过。很多事件的文字仍会提到街道或对面的邻居。
+已有的存档不能搬家。剧情模式的教程仍在原来的地方进行，结束后才搬进所选的住处。在所选的住处看不到邻居在外面走动，很多事件的文字写的是幸存者自己的家。
 
 [h2]会用到什么[/h2]
-不会访问游戏目录以外的任何地方，不联网。它会给住在灯塔的存档做标记，其他存档不变。
+不会访问游戏目录以外的任何地方，不联网。它会给住在所选住处的存档做标记，其他存档不变。
 
 [h2]卸载[/h2]
-开启 UninstallPrep，逐个读取灯塔存档并保存，再退出游戏，从 BepInEx\plugins 中删除 LighthouseHome.dll。之后这些存档会以灯塔挑战读取。如果跳过这一步，它们会在角色自己家里读取，摆着灯塔的家具。
+开启 UninstallPrep，逐个读取住在所选住处的存档并保存，再退出游戏，从 BepInEx\plugins 中删除 HomePicker.dll。之后，灯塔的存档会以灯塔挑战读取，住在其他幸存者家里的存档会变成那位幸存者的存档。如果跳过这一步，它们会在幸存者自己家里读取，却摆着另一个住处的家具。
