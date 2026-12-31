@@ -15,7 +15,7 @@ public class HookTargetsGameBuildTests
         var (hooks, unread) = ModHooks.InMod();
 
         Assert.Empty(unread);
-        Assert.True(hooks.Count >= 28, $"only {hooks.Count} hooks were read");
+        Assert.True(hooks.Count >= 36, $"only {hooks.Count} hooks were read");
         Assert.Empty(hooks.SelectMany(Problems));
     }
 
@@ -46,13 +46,15 @@ public class HookTargetsGameBuildTests
         Assert.NotEmpty(Problems(Assert.Single(ModHooks.In(source).Hooks)));
     }
 
-    // The interop DLL counts no caller for these. GameKey.IsEventBlockedForCurrentSave ends by calling the first, and
-    // TimedPlaybackManager.OnEventRegister signs the other two up for the game's events.
+    // The interop DLL counts no caller for these. GameKey.IsEventBlockedForCurrentSave ends by calling the first,
+    // TimedPlaybackManager.OnEventRegister signs the next two up for the game's events, and GameSaveManager.SaveCountDownEnd
+    // calls the last.
     private static readonly HashSet<string> CalledAnyway = new()
     {
         "ChallengeHomeRules.IsPureEndlessMoodEventNow",
         "TimedPlaybackManager.OnVetEvacDepartPlay",
         "TimedPlaybackManager.OnVetHoldEndingPlay",
+        "GameSaveManager.CapturePrepRecord",
     };
 
     private static IEnumerable<string> Problems(ModHook hook)
@@ -84,6 +86,7 @@ public class HookTargetsGameBuildTests
         if (argument == null) return $"it has no argument {parameter.Name}";
         if (argument.Type != parameter.Type) return $"{parameter.Name} is a {argument.Type}, not a {parameter.Type}";
 
-        return argument.IsByRef == parameter.IsByRef ? null : $"{parameter.Name} is {(argument.IsByRef ? "" : "not ")}passed by reference";
+        // A prefix may take a plain argument by reference, to change what the game's method gets.
+        return argument.IsByRef == parameter.IsByRef || (hook.IsPrefix && parameter.IsByRef) ? null : $"{parameter.Name} is {(argument.IsByRef ? "" : "not ")}passed by reference";
     }
 }

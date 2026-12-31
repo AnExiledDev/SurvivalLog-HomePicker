@@ -14,7 +14,7 @@ In Survival Log you can only live at the lighthouse in its challenge, which has 
 - **Trap spots**: the game has none at the lighthouse, so traps couldn't be set there. The mod adds 23, indoors, in the yard, on the terrace and in the basement.
 - **Lines that fit**: the opening and a few event texts were written for a house on a street. They have new lines for the island, in English and Simplified Chinese.
 
-Your other saves and the lighthouse challenge don't change.
+Your other saves and the lighthouse challenge don't change. When the countdown of an endless run ends, the game keeps a copy you can start again from. Lighthouse runs get their own copies, labeled `Lighthouse`, so they never replace the ones from the character's own home.
 
 ## Known issues and limits
 
@@ -51,6 +51,8 @@ Get your lighthouse saves ready first. If you skip this, they load in the charac
 3. Quit the game and delete `LighthouseHome.dll` from the `BepInEx\plugins` folder.
 
 Those saves then load as the lighthouse challenge, with its goal and rules, since that is the only way to live there without the mod. To go back to playing with the mod, turn `UninstallPrep` off, load the save and save it again.
+
+The countdown copies of lighthouse runs aren't listed without the mod. They come back when you install it again.
 
 For a clean slate, also delete `BepInEx\config\com.dev.survivallog.lighthousehome.cfg`, `BepInEx\lighthouse-home.log` and `BepInEx\lighthouse-home.log.1` if it is there.
 

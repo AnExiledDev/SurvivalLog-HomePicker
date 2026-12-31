@@ -47,6 +47,7 @@ public sealed class Plugin : BasePlugin
         TrapBoxes.Apply(hooks);
         TrapReturn.Apply(hooks, log.Write);
         UninstallPrep.Apply(hooks);
+        CopyShelf.Apply(hooks);
 
         // Last, and only when the hooks around them are in: with half of them the game would load the wrong home.
         if (canStart && canLiveThere) GameChecks.Apply(log.Write, log.WriteError);

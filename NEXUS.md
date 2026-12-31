@@ -16,7 +16,7 @@ In Survival Log you can only live at the lighthouse in its challenge, which has 
 [*][b]Trap spots[/b]: the game has none at the lighthouse, so traps couldn't be set there. The mod adds 23, indoors, in the yard, on the terrace and in the basement.[/*]
 [*][b]Lines that fit[/b]: the opening and a few event texts were written for a house on a street. They have new lines for the island, in English and Simplified Chinese.[/*]
 [/list]
-Your other saves and the lighthouse challenge don't change.
+Your other saves and the lighthouse challenge don't change. When the countdown of an endless run ends, the game keeps a copy you can start again from. Lighthouse runs get their own copies, labeled Lighthouse, so they never replace the ones from the character's own home.
 
 [size=5]Known issues[/size]
 [list]
@@ -57,7 +57,7 @@ Get your lighthouse saves ready first. If you skip this, they load in the charac
 [*]Load each lighthouse save and save it. Traps you set at the lighthouse go back to your bag. Don't set new ones after that.[/*]
 [*]Quit the game and delete [font=Courier New]LighthouseHome.dll[/font] from the [font=Courier New]BepInEx\plugins[/font] folder.[/*]
 [/list]
-Those saves then load as the lighthouse challenge, with its goal and rules, since that is the only way to live there without the mod.
+Those saves then load as the lighthouse challenge, with its goal and rules, since that is the only way to live there without the mod. The countdown copies of lighthouse runs aren't listed without the mod.
 
 [size=5]Configuration[/size]
 The one setting is [font=Courier New]UninstallPrep[/font]. Change it in game on the Mod Manager's Mods screen, or edit [font=Courier New]BepInEx\config\com.dev.survivallog.lighthousehome.cfg[/font] while the game is closed (see [url=https://github.com/AnExiledDev/SurvivalLog-LighthouseHome/blob/main/CONFIG.md]CONFIG.md[/url]).
@@ -84,7 +84,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-Lighthous
 [*][b]陷阱位置[/b]：游戏在灯塔没有陷阱位置，本来放不了陷阱。模组加了 23 个，分布在室内、院子、露台和地下室。[/*]
 [*][b]合适的台词[/b]：开场和少数事件的文字原本写的是街边的房子，现在换成了适合海岛的新台词，有英文和简体中文。[/*]
 [/list]
-你的其他存档和灯塔挑战都不受影响。
+你的其他存档和灯塔挑战都不受影响。无尽模式的倒计时结束时，游戏会留一份可以重新开始的记录。灯塔的记录单独保存，标着「灯塔」，不会覆盖自己家的记录。
 
 [size=5]已知问题[/size]
 [list]
@@ -124,7 +124,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-Lighthous
 [*]逐个读取灯塔存档并保存。灯塔里布置的陷阱会退回背包，之后请不要再布置。[/*]
 [*]退出游戏，从 [font=Courier New]BepInEx\plugins[/font] 文件夹中删除 [font=Courier New]LighthouseHome.dll[/font]。[/*]
 [/list]
-之后这些存档会以灯塔挑战读取，带有挑战的目标和规则，因为没有本模组时只有挑战才能住在灯塔。
+之后这些存档会以灯塔挑战读取，带有挑战的目标和规则，因为没有本模组时只有挑战才能住在灯塔。没有本模组时，灯塔的倒计时记录不会显示。
 
 [size=5]配置[/size]
 唯一的设置是 [font=Courier New]UninstallPrep[/font]。可以在游戏内 Mod Manager 的「模组」界面修改，也可以在游戏关闭时编辑 [font=Courier New]BepInEx\config\com.dev.survivallog.lighthousehome.cfg[/font]。配置文件里有中文说明，完整说明见 [url=https://github.com/AnExiledDev/SurvivalLog-LighthouseHome/blob/main/CONFIG.md]CONFIG.md[/url]（英文）。

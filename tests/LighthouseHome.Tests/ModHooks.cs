@@ -5,8 +5,8 @@ namespace LighthouseHome.Tests;
 /// <summary>One argument of a hook, such as "ref int genRowSum". The type is written short, with any using alias filled in.</summary>
 internal sealed record HookParameter(string Name, string Type, bool IsByRef);
 
-/// <summary>One hook method: the game class and method it goes on, the overload it picks (null when it names none), and its own arguments.</summary>
-internal sealed record ModHook(string Type, string Method, IReadOnlyList<string>? Overload, IReadOnlyList<HookParameter> Parameters);
+/// <summary>One hook method: the game class and method it goes on, the overload it picks (null when it names none), its own arguments, and whether it runs before the method.</summary>
+internal sealed record ModHook(string Type, string Method, IReadOnlyList<string>? Overload, IReadOnlyList<HookParameter> Parameters, bool IsPrefix);
 
 /// <summary>
 /// Reads the mod's hooks from its source. Hooks go in through one line of
@@ -15,7 +15,7 @@ internal sealed record ModHook(string Type, string Method, IReadOnlyList<string>
 /// </summary>
 internal static class ModHooks
 {
-    private static readonly Regex Hook = new(@"\.Patch\(typeof\(\w+\), typeof\((?<type>\w+)\), ""(?<method>\w+)""(?:, new\[\] \{(?<overload>[^}]*)\})?(?:, (?:prefix|postfix|finalizer): nameof\((?<hook>\w+)\))+(?:, consequence: (?:\w+|""[^""]*""))?\)");
+    private static readonly Regex Hook = new(@"\.Patch\(typeof\(\w+\), typeof\((?<type>\w+)\), ""(?<method>\w+)""(?:, new\[\] \{(?<overload>[^}]*)\})?(?:, (?<kind>prefix|postfix|finalizer): nameof\((?<hook>\w+)\))+(?:, consequence: (?:\w+|""[^""]*""))?\)");
     private static readonly Regex AnyHook = new(@"\.Patch(?:OrThrow)?\(|\.PatchAll\(|\[HarmonyPatch");
     private static readonly Regex Alias = new(@"^using (?<alias>\w+) = (?<name>[^;]+);", RegexOptions.Multiline);
     private static readonly Regex CommentLine = new(@"^\s*//.*$", RegexOptions.Multiline);
@@ -46,11 +46,12 @@ internal static class ModHooks
         var unread = AnyHook.Matches(code).Where(match => !read.Contains(match.Index)).Select(match => code[match.Index..].Split('\n')[0]).ToList();
         var aliases = Alias.Matches(code).ToDictionary(match => match.Groups["alias"].Value, match => match.Groups["name"].Value);
 
-        var hooks = placed.SelectMany(match => match.Groups["hook"].Captures.Select(hook => new ModHook(
+        var hooks = placed.SelectMany(match => match.Groups["hook"].Captures.Select((hook, i) => new ModHook(
             match.Groups["type"].Value,
             match.Groups["method"].Value,
             match.Groups["overload"].Success ? TypeOf.Matches(match.Groups["overload"].Value).Select(type => type.Groups[1].Value).ToList() : null,
-            Parameters(code, hook.Value, aliases)))).ToList();
+            Parameters(code, hook.Value, aliases),
+            match.Groups["kind"].Captures[i].Value == "prefix"))).ToList();
 
         return (hooks, unread);
     }
@@ -66,7 +67,7 @@ internal static class ModHooks
             var words = text.Split(' ');
             var type = words[^2].TrimEnd('?');
 
-            return new HookParameter(words[^1], Namespace.Replace(aliases.GetValueOrDefault(type, type), ""), words[0] is "ref" or "out");
+            return new HookParameter(words[^1], Namespace.Replace(aliases.GetValueOrDefault(type, type), "").Replace(" ", ""), words[0] is "ref" or "out");
         }).ToList();
     }
 }
