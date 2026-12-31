@@ -52,10 +52,10 @@ html.quality-low #slhome, html.quality-low #slhome .slhome-panel { animation: no
   let waiting = 0;
   let isStarting = false;
 
-  function send(home) {
+  function send(message) {
     const target = (window.top && window.top.vuplex) || window.vuplex;
 
-    if (target) target.postMessage(PREFIX + 'pick|' + home);
+    if (target) target.postMessage(PREFIX + message);
   }
 
   function shownCard() {
@@ -98,8 +98,11 @@ html.quality-low #slhome, html.quality-low #slhome .slhome-panel { animation: no
     if (waiting) return;
 
     document.getElementById(ID).classList.add('is-waiting');
-    waiting = setTimeout(close, ANSWER_MS);
-    send(picked);
+    waiting = setTimeout(() => {
+      close();
+      send('cancel');
+    }, ANSWER_MS);
+    send('pick|' + picked);
   }
 
   function card(home, own) {

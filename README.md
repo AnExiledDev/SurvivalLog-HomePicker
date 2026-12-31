@@ -56,7 +56,9 @@ Get the saves with a picked home ready first. If you skip this, they load in the
 2. Load each save with a picked home and save it. Traps you set at the lighthouse go back to your bag. Don't set new ones after that.
 3. Quit the game and delete `HomePicker.dll` from the `BepInEx\plugins` folder.
 
-A lighthouse save then loads as the lighthouse challenge, with its goal and rules, since that is the only way to live there without the mod. A save in another survivor's home goes on as that survivor, since each home belongs to one survivor without the mod. To go back to playing with the mod, turn `UninstallPrep` off, load the save and save it again. It is then your survivor in the picked home again.
+A lighthouse save then loads as the lighthouse challenge, since that is the only way to live there without the mod. It doesn't get the 50 day goal or the handicaps. A save in another survivor's home goes on as that survivor, since each home belongs to one survivor without the mod. To go back to playing with the mod, turn `UninstallPrep` off, load the save and save it again. It is then your survivor in the picked home again.
+
+Don't go back to an earlier day or an ending from before you got the save ready. Those copies aren't changed, and may load wrong without the mod.
 
 The countdown copies of runs in a picked home aren't listed without the mod. They come back when you install it again.
 

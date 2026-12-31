@@ -41,6 +41,8 @@ internal static unsafe class GameChecks
     /// <returns>Whether all seven checks were changed. When false, none was.</returns>
     public static bool Apply(Action<string> write, Action<string> writeError)
     {
+        var undo = new Stack<(IntPtr Start, byte[] Code)>();
+
         try
         {
             var answers = new (CheckCode Check, IntPtr Answer)[]
@@ -77,9 +79,11 @@ internal static unsafe class GameChecks
 
             for (var i = 0; i < answers.Length; i++)
             {
+                undo.Push((starts[i], Read(starts[i], JumpCode.Length)));
                 Write(starts[i], JumpCode.To((long)answers[i].Answer), write);
-                Claims.ChangedBytes(Plugin.Guid, typeof(ChallengeHomeRules), answers[i].Check.Method, 0, JumpCode.Length);
             }
+
+            foreach (var (check, _) in answers) Claims.ChangedBytes(Plugin.Guid, typeof(ChallengeHomeRules), check.Method, 0, JumpCode.Length);
 
             IsInPlace = true;
             write("the game's seven lighthouse checks now know about lighthouse homes");
@@ -89,8 +93,28 @@ internal static unsafe class GameChecks
         catch (Exception ex)
         {
             writeError("could not change the game's lighthouse checks, so the lighthouse can't be picked: " + ex);
+            PutBack(undo, writeError);
 
-            return false;
+            return IsInPlace;
+        }
+    }
+
+    /// <summary>Some of the checks changed and some not would load half a lighthouse.</summary>
+    private static void PutBack(Stack<(IntPtr Start, byte[] Code)> undo, Action<string> writeError)
+    {
+        if (IsInPlace) return;
+
+        foreach (var (start, code) in undo)
+        {
+            try
+            {
+                // The write that failed never changed anything.
+                if (!Read(start, code.Length).SequenceEqual(code)) Write(start, code, writeError);
+            }
+            catch (Exception ex)
+            {
+                writeError("could not put one of the game's lighthouse checks back, so restart the game: " + ex);
+            }
         }
     }
 

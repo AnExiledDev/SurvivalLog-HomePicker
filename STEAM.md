@@ -39,7 +39,7 @@ A run you already have can't move. The tutorial of a story run plays in its usua
 Nothing outside the game folder, no internet. It marks the saves that live in a picked home. Your other saves don't change.
 
 [h2]Uninstall[/h2]
-Turn on UninstallPrep, load each save with a picked home and save it, then quit and delete HomePicker.dll from BepInEx\plugins. A lighthouse save then loads as the lighthouse challenge, and a save in another survivor's home goes on as that survivor. If you skip this, they load in the survivor's own home with the other home's furniture.
+Turn on UninstallPrep, load each save with a picked home and save it, then quit and delete HomePicker.dll from BepInEx\plugins. A lighthouse save then loads as the lighthouse challenge, and a save in another survivor's home goes on as that survivor. Don't go back to an earlier day or an ending from before you got the save ready. Those copies aren't changed, and may load wrong without the mod. If you skip this, they load in the survivor's own home with the other home's furniture.
 
 [h2]Links[/h2]
 [url=https://github.com/AnExiledDev/SurvivalLog-HomePicker]Source code (MIT)[/url] | [url=https://discord.gg/pDrQtqbZgb]Modding Discord[/url]
@@ -76,4 +76,4 @@ For bugs, send BepInEx\LogOutput.log and BepInEx\home-picker.log.
 不会访问游戏目录以外的任何地方，不联网。它会给住在所选住处的存档做标记，其他存档不变。
 
 [h2]卸载[/h2]
-开启 UninstallPrep，逐个读取住在所选住处的存档并保存，再退出游戏，从 BepInEx\plugins 中删除 HomePicker.dll。之后，灯塔的存档会以灯塔挑战读取，住在其他幸存者家里的存档会变成那位幸存者的存档。如果跳过这一步，它们会在幸存者自己家里读取，却摆着另一个住处的家具。
+开启 UninstallPrep，逐个读取住在所选住处的存档并保存，再退出游戏，从 BepInEx\plugins 中删除 HomePicker.dll。之后，灯塔的存档会以灯塔挑战读取，住在其他幸存者家里的存档会变成那位幸存者的存档。请不要回到处理存档之前的某一天或结局，那些记录没有改动，可能无法正常读取。如果跳过这一步，它们会在幸存者自己家里读取，却摆着另一个住处的家具。

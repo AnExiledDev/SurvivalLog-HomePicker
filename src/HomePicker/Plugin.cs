@@ -46,7 +46,7 @@ public sealed class Plugin : BasePlugin
         EndingFilmPlaces.Apply(hooks);
         TrapBoxes.Apply(hooks);
         TrapReturn.Apply(hooks, log.Write);
-        UninstallPrep.Apply(hooks);
+        UninstallPrep.Apply(hooks, log.WriteError);
         CopyShelf.Apply(hooks);
 
         // Last, and only when the hooks around them are in: with half of them the game would load the wrong home.

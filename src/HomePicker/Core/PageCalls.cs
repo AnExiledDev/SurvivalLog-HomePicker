@@ -54,6 +54,9 @@ public static class PageMessage
     public const string Prefix = "slmod|home|";
     private const string Pick = Prefix + "pick|";
 
+    /// <summary>The page stopped waiting for its answer, so the run did not start.</summary>
+    public const string Cancel = Prefix + "cancel";
+
     /// <returns>The home picked, or null for anything else.</returns>
     public static int? PickIn(string? message) =>
         message != null && message.StartsWith(Pick, StringComparison.Ordinal) && int.TryParse(message.AsSpan(Pick.Length), out var home) && Homes.IsHome(home) ? home : null;

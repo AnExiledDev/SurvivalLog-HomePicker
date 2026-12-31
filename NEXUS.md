@@ -65,7 +65,7 @@ Get the saves with a picked home ready first. If you skip this, they load in the
 [*]Load each save with a picked home and save it. Traps you set at the lighthouse go back to your bag. Don't set new ones after that.[/*]
 [*]Quit the game and delete [font=Courier New]HomePicker.dll[/font] from the [font=Courier New]BepInEx\plugins[/font] folder.[/*]
 [/list]
-A lighthouse save then loads as the lighthouse challenge, with its goal and rules, since that is the only way to live there without the mod. A save in another survivor's home goes on as that survivor, since each home belongs to one survivor without the mod. The countdown copies of runs in a picked home aren't listed without the mod.
+A lighthouse save then loads as the lighthouse challenge, since that is the only way to live there without the mod. It doesn't get the 50 day goal or the handicaps. A save in another survivor's home goes on as that survivor, since each home belongs to one survivor without the mod. Don't go back to an earlier day or an ending from before you got the save ready. Those copies aren't changed, and may load wrong without the mod. The countdown copies of runs in a picked home aren't listed without the mod.
 
 [size=5]Configuration[/size]
 The one setting is [font=Courier New]UninstallPrep[/font]. Change it in game on the Mod Manager's Mods screen, or edit [font=Courier New]BepInEx\config\com.dev.survivallog.homepicker.cfg[/font] while the game is closed (see [url=https://github.com/AnExiledDev/SurvivalLog-HomePicker/blob/main/CONFIG.md]CONFIG.md[/url]).
@@ -138,7 +138,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-HomePicke
 [*]逐个读取住在所选住处的存档并保存。灯塔里布置的陷阱会退回背包，之后请不要再布置。[/*]
 [*]退出游戏，从 [font=Courier New]BepInEx\plugins[/font] 文件夹中删除 [font=Courier New]HomePicker.dll[/font]。[/*]
 [/list]
-之后，灯塔的存档会以灯塔挑战读取，带有挑战的目标和规则，因为没有本模组时只有挑战才能住在灯塔。住在其他幸存者家里的存档会变成那位幸存者的存档，因为没有本模组时每个家只属于一位幸存者。没有本模组时，所选住处的倒计时记录不会显示。
+之后，灯塔的存档会以灯塔挑战读取，因为没有本模组时只有挑战才能住在灯塔，但不会有 50 天目标和挑战的负面效果。住在其他幸存者家里的存档会变成那位幸存者的存档，因为没有本模组时每个家只属于一位幸存者。移除本模组后，请不要回到处理存档之前的某一天或结局，那些记录没有改动，可能无法正常读取。没有本模组时，所选住处的倒计时记录不会显示。
 
 [size=5]配置[/size]
 唯一的设置是 [font=Courier New]UninstallPrep[/font]。可以在游戏内 Mod Manager 的「模组」界面修改，也可以在游戏关闭时编辑 [font=Courier New]BepInEx\config\com.dev.survivallog.homepicker.cfg[/font]。配置文件里有中文说明，完整说明见 [url=https://github.com/AnExiledDev/SurvivalLog-HomePicker/blob/main/CONFIG.md]CONFIG.md[/url]（英文）。

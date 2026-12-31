@@ -26,6 +26,7 @@ public class PageCallsTests
     [InlineData("slmod|home|pick|5", null)]
     [InlineData("slmod|home|pick|", null)]
     [InlineData("slmod|home|101", null)]
+    [InlineData("slmod|home|cancel", null)]
     [InlineData("slmod|other|pick|1", null)]
     [InlineData(null, null)]
     public void OnlyAHomeIsAPick(string? message, int? home) => Assert.Equal(home, PageMessage.PickIn(message));
@@ -34,7 +35,8 @@ public class PageCallsTests
     public void ThePageScriptAndTheModUseTheSameNames()
     {
         Assert.Contains($"PREFIX = '{PageMessage.Prefix}'", Script);
-        Assert.Contains("PREFIX + 'pick|'", Script);
+        Assert.Contains("send('pick|' + picked)", Script);
+        Assert.Contains($"send('{PageMessage.Cancel[PageMessage.Prefix.Length..]}')", Script);
         Assert.Contains("window.__slhome =", Script);
         Assert.Contains("window.__slhomeWords", Script);
         Assert.Contains("w.__slhome.go(101)", PageCalls.Go(101));

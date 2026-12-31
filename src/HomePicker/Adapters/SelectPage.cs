@@ -115,6 +115,8 @@ internal static class SelectPage
 
     private static void OnMessage(string message)
     {
+        // Without this, the home would be used by the next run started some other way.
+        if (message == PageMessage.Cancel) _choice.Pick(Choice.OwnHome);
         if (PageMessage.PickIn(message) is not { } home) return;
 
         _choice.Pick(home);

@@ -12,6 +12,8 @@ Where you live isn't a setting. You pick it when you start a run, after you pick
 
 To remove the mod: turn it on, load each save with a picked home, save it, quit the game, then remove the mod. Traps you set at the lighthouse go back to your bag when the save loads. Don't set new ones after that.
 
+Don't go back to an earlier day or an ending from before you got the save ready. Those copies aren't changed, and may load wrong without the mod.
+
 The save list shows a prepared lighthouse save as a challenge, and any other prepared save with the survivor whose home it is. To keep playing with the mod, turn the setting off, load the save and save it again. It is then your survivor's normal run again.
 
 Saves in a survivor's own home aren't touched.
