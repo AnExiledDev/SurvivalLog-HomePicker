@@ -1,0 +1,264 @@
+{
+  "format": 1,
+  "language": "ru-RU",
+  "name": "Русский",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "HomePicker.config.Uninstall.UninstallPrep": {
+      "en": "Gets your saves ready for removing this mod. Turn it on, load each save where you live in a picked home, save it, quit the game, then remove the mod. A save at the lighthouse then loads as the lighthouse challenge. A save in another survivor's home goes on as that survivor. Traps you set at the lighthouse go back to your bag, so don't set new ones after that. Turn it off again to keep playing with the mod: the next save puts everything back. Off by default.",
+      "zh": "卸载本模组前用来处理存档。开启后，逐个读取住在所选住处的存档并保存，退出游戏，再删除模组。灯塔的存档之后会以灯塔挑战读取；住在其他幸存者家里的存档，之后会变成那位幸存者的存档。灯塔里布置的陷阱会退回背包，请不要再重新布置。想继续使用模组就把它关掉，下一次保存会全部恢复。默认关闭。",
+      "text": "Готовит сохранения к удалению этого мода. Включите, загрузите и сохраните каждую игру, где вы живёте в выбранном доме, выйдите из игры и удалите мод. После этого сохранение на маяке загрузится как испытание с маяком. Сохранение в доме другого выжившего продолжится за этого выжившего. Ловушки, поставленные на маяке, вернутся в сумку, поэтому новые после этого не ставьте. Чтобы играть с модом дальше, выключите настройку: следующее сохранение вернёт всё как было. По умолчанию выключено."
+    },
+    "HomePicker.about.Name": {
+      "en": "Home Picker",
+      "zh": "选择住处",
+      "text": "Home Picker"
+    },
+    "HomePicker.about.Description": {
+      "en": "Pick a survivor, then pick the home they live in: any of the four survivors' homes, or the lighthouse. Works in story and endless runs. It stays a normal run, with the normal events and quests and no challenge rules.",
+      "zh": "先选角色，再选住处：四名幸存者的家和灯塔都可以选。剧情模式和无尽模式都支持。仍然是普通存档，事件和任务照常出现，没有挑战规则。",
+      "text": "Выберите выжившего, а затем дом, где он будет жить: дом любого из четырёх выживших или маяк. Работает в сюжетном и бесконечном режимах. Это обычная игра с обычными событиями и заданиями, без правил испытания."
+    },
+    "HomePicker.CopyTexts.Label": {
+      "en": "{0} · {1}",
+      "zh": "{0} · {1}",
+      "text": "{0} · {1}"
+    },
+    "HomePicker.HomeTexts.MorningSky": {
+      "en": "You've picked up a new habit: first thing every morning, you check the sky and the sea. You need to know what this house is up against today.",
+      "zh": "你养成了个新习惯：每天早上先看一眼窗外的天色和海面。得提前知道，今天这屋子要对付什么。",
+      "text": "У вас появилась новая привычка: каждое утро первым делом смотреть на небо и море. Нужно знать, что сегодня ждёт этот дом."
+    },
+    "HomePicker.HomeTexts.LastLight": {
+      "en": "Looking out the window, there isn't a single light left on the far shore. Yours is the only one still lit.",
+      "zh": "从窗户望出去，对岸一盏灯都没有了，只有你这儿还亮着。",
+      "text": "Вы смотрите в окно: на том берегу не осталось ни одного огонька. Горит только ваш."
+    },
+    "HomePicker.HomeTexts.LastPlace": {
+      "en": "The last place worth going fell off the map last week. Now there's only this island.",
+      "zh": "地图上最后一个还能去的地方，上周也没了。现在只剩这座岛。",
+      "text": "Последнее место, куда стоило ходить, на прошлой неделе исчезло с карты. Теперь остался только этот остров."
+    },
+    "HomePicker.HomeTexts.Lines.ConstantText_Text_UI_AwakeTips_E0": {
+      "en": "You wake to the sound of waves. The calendar says it's that day again. In a few hours, everything goes wrong across the water.\nThis time you didn't stay in the city. You moved out to the island early, into the house below the lighthouse.\nStock up while you can still get into the city.",
+      "zh": "你醒过来，先听见浪声。日历停在这一天，再过几个小时，对岸就会出事。\n这次你没留在城里，提前搬到了岛上，住在灯塔下面的屋子里。\n趁还能进城，把东西备齐。",
+      "text": "Вы просыпаетесь от шума волн. На календаре снова тот самый день. Через несколько часов на том берегу всё рухнет.\nВ этот раз вы не остались в городе. Вы заранее перебрались на остров, в дом под маяком.\nЗапасайтесь, пока ещё можно попасть в город."
+    },
+    "HomePicker.HomeTexts.Lines.ConstantText_Text_UI_AwakeTips_E0_2": {
+      "en": "You wake to the sound of waves. The calendar says it's that day again. In a few hours, everything goes wrong across the water.\nThis time you didn't stay in the city. You moved out to the island early. The seeds you never got to plant last time are going in the ground.\nStock up while you can still get into the city.",
+      "zh": "你醒过来，先听见浪声。日历停在这一天，再过几个小时，对岸就会出事。\n这次你没留在城里，提前搬到了岛上。上次没来得及种下去的种子，这次要种下去。\n趁还能进城，把东西备齐。",
+      "text": "Вы просыпаетесь от шума волн. На календаре снова тот самый день. Через несколько часов на том берегу всё рухнет.\nВ этот раз вы не остались в городе. Вы заранее перебрались на остров. Семена, которые в прошлый раз так и не удалось посадить, теперь пойдут в землю.\nЗапасайтесь, пока ещё можно попасть в город."
+    },
+    "HomePicker.HomeTexts.Lines.ConstantText_Text_UI_AwakeTips_E0_3": {
+      "en": "You wake to the sound of waves. The calendar says it's that day again. In a few hours, everything goes wrong across the water.\nThis time you didn't stay in the city. You moved out to the island early. The house below the tower has room, so you can haul stock back one trip at a time.\nStock up while you can still get into the city.",
+      "zh": "你醒过来，先听见浪声。日历停在这一天，再过几个小时，对岸就会出事。\n这次你没留在城里，提前搬到了岛上。塔下的屋子不小，货可以一趟一趟运回来。\n趁还能进城，把东西备齐。",
+      "text": "Вы просыпаетесь от шума волн. На календаре снова тот самый день. Через несколько часов на том берегу всё рухнет.\nВ этот раз вы не остались в городе. Вы заранее перебрались на остров. В доме под башней много места, так что запасы можно возить рейс за рейсом.\nЗапасайтесь, пока ещё можно попасть в город."
+    },
+    "HomePicker.HomeTexts.Lines.BlackScreen_Voice_4802": {
+      "en": "The lighthouse lamp flickers a few times and goes out.",
+      "zh": "塔灯闪了几下就灭了。",
+      "text": "Лампа маяка несколько раз мигает и гаснет."
+    },
+    "HomePicker.HomeTexts.Lines.BlackScreen_Voice_4805": {
+      "en": "This island is home now. There's work to do at first light.",
+      "zh": "从今天起，这座岛就是家了。天一亮就得忙起来。",
+      "text": "Теперь этот остров мой дом. С рассветом пора за работу."
+    },
+    "HomePicker.HomeTexts.Lines.BlackScreen_Voice_30105": {
+      "en": "This isn't the warehouse. It's the house below the lighthouse. The calendar on the wall... the disaster, hasn't happened yet?",
+      "zh": "这里不是仓库，是灯塔下面的屋子。墙上的日历……灾变，还没发生？",
+      "text": "Это не склад. Это дом под маяком. Календарь на стене... катастрофы ещё не было?"
+    },
+    "HomePicker.HomeTexts.Lines.BlackScreen_Voice_31106": {
+      "en": "I remember now... I remember everything. This time, I'm going to make this island an iron fortress.",
+      "zh": "我记得了……全都记得。这一次，我要把这座岛备成铁桶。",
+      "text": "Теперь я помню... помню всё. На этот раз я превращу этот остров в неприступную крепость."
+    },
+    "HomePicker.HomeTexts.Lines.BlackScreen_Voice_40104": {
+      "en": "There's an old lighthouse on the island across the water. It's been empty for years. Thick walls, a yard, and the sea on every side.",
+      "zh": "对岸的岛上有座旧灯塔，空了好些年。墙厚，有院子，四面都是海。",
+      "text": "На острове за проливом стоит старый маяк. Он пустует уже много лет. Толстые стены, двор и море со всех сторон."
+    },
+    "HomePicker.HomeTexts.Lines.BlackScreen_Voice_40111": {
+      "en": "In times of danger, you want water between you and the city.",
+      "zh": "人在危险的时候，总想和城里隔着一片水。",
+      "text": "Когда опасно, хочется, чтобы между тобой и городом была вода."
+    },
+    "HomePicker.HomeTexts.Lines.BlackScreen_Voice_40112": {
+      "en": "The old lighthouse on the island...",
+      "zh": "岛上的旧灯塔……",
+      "text": "Старый маяк на острове..."
+    },
+    "HomePicker.HomeTexts.Lines.Event_EventDes_48021": {
+      "en": "You've picked up a new habit: first thing every morning, you check the sky and the sea. You need to know what this house is up against today.",
+      "zh": "你养成了个新习惯：每天早上先看一眼窗外的天色和海面。得提前知道，今天这屋子要对付什么。",
+      "text": "У вас появилась новая привычка: каждое утро первым делом смотреть на небо и море. Нужно знать, что сегодня ждёт этот дом."
+    },
+    "HomePicker.HomeTexts.Lines.Event_EventDesTaskEnd_48021": {
+      "en": "You've picked up a new habit: first thing every morning, you check the sky and the sea. You need to know what this house is up against today.",
+      "zh": "你养成了个新习惯：每天早上先看一眼窗外的天色和海面。得提前知道，今天这屋子要对付什么。",
+      "text": "У вас появилась новая привычка: каждое утро первым делом смотреть на небо и море. Нужно знать, что сегодня ждёт этот дом."
+    },
+    "HomePicker.HomeTexts.Lines.Event_EventDes_48024": {
+      "en": "Looking out the window, there isn't a single light left on the far shore. Yours is the only one still lit.",
+      "zh": "从窗户望出去，对岸一盏灯都没有了，只有你这儿还亮着。",
+      "text": "Вы смотрите в окно: на том берегу не осталось ни одного огонька. Горит только ваш."
+    },
+    "HomePicker.HomeTexts.Lines.Event_EventDesTaskEnd_48024": {
+      "en": "Looking out the window, there isn't a single light left on the far shore. Yours is the only one still lit.",
+      "zh": "从窗户望出去，对岸一盏灯都没有了，只有你这儿还亮着。",
+      "text": "Вы смотрите в окно: на том берегу не осталось ни одного огонька. Горит только ваш."
+    },
+    "HomePicker.HomeTexts.Lines.Event_Info_48024": {
+      "en": "There isn't a single light left on the far shore. Yours is the only one still lit.",
+      "zh": "对岸一盏灯都没有了，只有你这儿还亮着。",
+      "text": "На том берегу не осталось ни одного огонька. Горит только ваш."
+    },
+    "HomePicker.HomeTexts.Lines.Event_Name_48031": {
+      "en": "Endless: Only This Island",
+      "zh": "无尽·只剩这座岛",
+      "text": "Бесконечный режим: только этот остров"
+    },
+    "HomePicker.HomeTexts.Lines.Event_EventDes_48031": {
+      "en": "The last place worth going fell off the map last week. Now there's only this island.",
+      "zh": "地图上最后一个还能去的地方，上周也没了。现在只剩这座岛。",
+      "text": "Последнее место, куда стоило ходить, на прошлой неделе исчезло с карты. Теперь остался только этот остров."
+    },
+    "HomePicker.HomeTexts.Lines.Event_EventDesTaskEnd_48031": {
+      "en": "The last place worth going fell off the map last week. Now there's only this island.",
+      "zh": "地图上最后一个还能去的地方，上周也没了。现在只剩这座岛。",
+      "text": "Последнее место, куда стоило ходить, на прошлой неделе исчезло с карты. Теперь остался только этот остров."
+    },
+    "HomePicker.HomeTexts.WarehouseQuests.Event_EventDes_61201": {
+      "en": "The key to the cold storage door hangs on the driver's key ring. He never carried it on him, he stuffed it under the driver's seat. On the day of the disaster, someone drove the truck away. It was running the supermarket route and never came back, taking the key with it. The truck is probably still parked in the loading area. Go find the key.",
+      "zh": "冷库门的钥匙挂在司机那串钥匙上。他从不揣在身上，总塞在驾驶座底下。灾难那天车让人开走了，跑的是超市那条线，就没再回来，钥匙也跟着走了。货车多半还停在卸货区。去把钥匙找回来。",
+      "text": "Ключ от холодильной камеры висит на связке водителя. Он никогда не носил её с собой, а засовывал под водительское сиденье. В день катастрофы кто-то угнал грузовик. Он шёл по маршруту до супермаркета и не вернулся, а с ним пропал и ключ. Скорее всего, грузовик всё ещё стоит в зоне разгрузки. Найдите ключ."
+    },
+    "HomePicker.HomeTexts.WarehouseQuests.Event_EventDesTaskEnd_61201": {
+      "en": "The truck is parked at the very back of the loading dock, the touched-up paint on its fender still visible. The cab door isn't locked, and the key ring is under the seat. The cold storage key is easy to recognize, its plastic tag is worn white. You take it off and put it in your pocket. Now you can open the cold storage when you get back to the warehouse.",
+      "zh": "车就停在卸货区最里面，挡泥板上还看得出补过漆的痕迹。驾驶室的门没锁，钥匙串就在座椅底下，冷库那把最好认，塑料牌都磨白了。你把它摘下来揣进口袋，回仓库就能开冷库了。",
+      "text": "Грузовик стоит в самом конце зоны разгрузки, на крыле всё ещё видна подкрашенная краска. Дверь кабины не заперта, связка лежит под сиденьем. Ключ от холодильной камеры узнать легко: пластиковая бирка стёрлась добела. Вы снимаете его и кладёте в карман. Теперь, вернувшись на склад, вы сможете открыть холодильную камеру."
+    },
+    "HomePicker.HomeTexts.WarehouseQuests.Event_EventDes_61202": {
+      "en": "The cold storage door in the back room of the warehouse is locked tight. After the power outage, the access card on the hook became Waste Plastic. The spare key is probably still in that refrigerated truck outside the supermarket. Go look for it and open the cold storage door.",
+      "zh": "仓库里间的冷库门锁得死死的，停电后挂在墙上的通行卡成了废塑料。备用钥匙多半还留在超市外那辆冷藏货车里，去找找看，把冷库门打开。",
+      "text": "Дверь холодильной камеры в дальней комнате склада заперта наглухо. После отключения света карта доступа на крючке стала просто пластиковым мусором. Запасной ключ, наверное, всё ещё в том рефрижераторе у супермаркета. Поищите его там и откройте холодильную камеру."
+    },
+    "HomePicker.HomeTexts.WarehouseQuests.Event_EventDesTaskEnd_61202": {
+      "en": "The cold storage door slowly gives way. The cold air has long since dissipated, but the items on the shelves are all still there. You take inventory, shelf by shelf. This entire \"stock\" is now yours. Every item you stockpile from now on is another layer of security.",
+      "zh": "冷库门缓缓让开，冷气早就散尽了，架子上的东西倒还都在。你一层一层地清点过去，这批「库存」，现在全归你了。往后囤下的每一件，都是往铁桶里再添的一分底气。",
+      "text": "Дверь холодильной камеры медленно поддаётся. Холод давно ушёл, но всё на полках осталось на месте. Полка за полкой вы всё пересчитываете. Весь этот \"склад\" теперь ваш. Каждая вещь, которую вы запасёте дальше, прибавит вам безопасности."
+    },
+    "HomePicker.HomeTexts.WarehouseQuests.Event_EventDes_61210": {
+      "en": "Once the power died, the garage roller door became dead weight. It only lifts with the manual lock key. According to the delivery log, the last run went to the hospital on the east side, and the key was left in the duty room safe there. Nobody ever went back for it. The hospital is accessible now. Go get it.",
+      "zh": "车库那道卷帘门断电后就成了死物，得靠手动锁的钥匙才能抬起来。照送货记录上写的，最后一趟货送去了城东医院，钥匙就留在那边值班室的保险柜里，再没人回去取过。医院现在能进了，去把它取回来。",
+      "text": "Когда пропало электричество, рулонные ворота гаража превратились в мёртвый груз. Поднять их можно только ключом от ручного замка. Судя по журналу доставки, последний рейс был в больницу на востоке города, и ключ остался там, в сейфе дежурной комнаты. За ним так никто и не вернулся. Теперь в больницу можно попасть. Заберите его."
+    },
+    "HomePicker.HomeTexts.WarehouseQuests.Event_EventDesTaskEnd_61210": {
+      "en": "The safe door hangs half open; the lock was pried long ago, and nothing left inside was worth taking. The garage key is still in the innermost slot, the marker writing on the red plastic tag faded almost past reading.",
+      "zh": "保险柜的门虚掩着，锁早被人撬过，里面剩下的东西没人看得上。车库的钥匙还在最里侧那格，红塑料圈上用记号笔写的字已经淡得快看不清了。",
+      "text": "Дверца сейфа приоткрыта: замок давно взломали, и ничего ценного внутри не осталось. Ключ от гаража всё ещё лежит в самой дальней ячейке, а надпись маркером на красной пластиковой бирке выцвела так, что её едва можно прочесть."
+    },
+    "HomePicker.HomeTexts.WarehouseQuests.Event_EventDes_48140": {
+      "en": "The cold storage door in the warehouse's inner section is locked tight. After the power outage, the access card on the hook became Waste Plastic. The lock is a simple one, though, and a key for it can be made. Head to the Workbench, make one yourself, and get that cold storage door open.",
+      "zh": "仓库里间的冷库门锁得死死的，停电后挂在墙上的通行卡成了废塑料。好在那把锁构造简单，钥匙自己就能做。去工作台做一把，把冷库门打开。",
+      "text": "Дверь холодильной камеры в глубине склада заперта наглухо. После отключения света карта доступа на крючке стала просто пластиковым мусором. Но замок простой, и ключ к нему можно сделать. Идите к верстаку, изготовьте ключ и откройте холодильную камеру."
+    },
+    "HomePicker.NameTexts.WageSlave": {
+      "en": "Wage Slave's home",
+      "zh": "打工仔的家",
+      "text": "Дом работяги"
+    },
+    "HomePicker.NameTexts.Student": {
+      "en": "Student's home",
+      "zh": "大学生的家",
+      "text": "Дом студента"
+    },
+    "HomePicker.NameTexts.Warehouse": {
+      "en": "Warehouse",
+      "zh": "仓库",
+      "text": "Склад"
+    },
+    "HomePicker.NameTexts.Barracks": {
+      "en": "Veteran's barracks",
+      "zh": "退伍军人的营房",
+      "text": "Казарма ветерана"
+    },
+    "HomePicker.NameTexts.Lighthouse": {
+      "en": "Lighthouse",
+      "zh": "灯塔",
+      "text": "Маяк"
+    },
+    "HomePicker.PageTexts.Lines.title": {
+      "en": "Pick a home",
+      "zh": "选择住处",
+      "text": "Выберите дом"
+    },
+    "HomePicker.PageTexts.Lines.own": {
+      "en": "Own home",
+      "zh": "自己家",
+      "text": "Свой дом"
+    },
+    "HomePicker.PageTexts.Lines.back": {
+      "en": "Back",
+      "zh": "返回",
+      "text": "Назад"
+    },
+    "HomePicker.PageTexts.Lines.start": {
+      "en": "Start",
+      "zh": "开始生存",
+      "text": "Запустить"
+    },
+    "HomePicker.PageTexts.Lines.name1": {
+      "en": "Wage Slave's home",
+      "zh": "打工仔的家",
+      "text": "Дом работяги"
+    },
+    "HomePicker.PageTexts.Lines.name2": {
+      "en": "Student's home",
+      "zh": "大学生的家",
+      "text": "Дом студента"
+    },
+    "HomePicker.PageTexts.Lines.name3": {
+      "en": "Warehouse",
+      "zh": "仓库",
+      "text": "Склад"
+    },
+    "HomePicker.PageTexts.Lines.name4": {
+      "en": "Veteran's barracks",
+      "zh": "退伍军人的营房",
+      "text": "Казарма ветерана"
+    },
+    "HomePicker.PageTexts.Lines.name101": {
+      "en": "Lighthouse",
+      "zh": "灯塔",
+      "text": "Маяк"
+    },
+    "HomePicker.PageTexts.Lines.about1": {
+      "en": "A rented house. Repair the stairs, clear the basement and fence the yard to get more room.",
+      "zh": "租来的小屋。修好楼梯、清出地下室、围起院子，就能多出不少地方。",
+      "text": "Съёмный дом. Почините лестницу, расчистите подвал и огородите двор, чтобы стало просторнее."
+    },
+    "HomePicker.PageTexts.Lines.about2": {
+      "en": "A house with an upstairs terrace. Repair the stairs, clear the basement and fence the yard to get more room.",
+      "zh": "楼上带露台的房子。修好楼梯、清出地下室、围起院子，就能多出不少地方。",
+      "text": "Дом с террасой наверху. Почините лестницу, расчистите подвал и огородите двор, чтобы стало просторнее."
+    },
+    "HomePicker.PageTexts.Lines.about3": {
+      "en": "One big hall. The cold storage, huts and garage open with keys. The west yard takes materials.",
+      "zh": "一整间大厂房。冷库、小屋和车库要用钥匙打开，西边院子要交材料改造。",
+      "text": "Один большой зал. Холодильная камера, пристройки и гараж открываются ключами. Для западного двора нужны материалы."
+    },
+    "HomePicker.PageTexts.Lines.about4": {
+      "en": "Barracks with an open second floor. The parade ground outside can be cleared for more room.",
+      "zh": "二楼一开始就能用。外面的操场清空后还能多出一块地方。",
+      "text": "Казарма с открытым вторым этажом. Плац снаружи можно расчистить, чтобы стало просторнее."
+    },
+    "HomePicker.PageTexts.Lines.about101": {
+      "en": "An island by the sea. The basement and the terrace are open once the disaster starts.",
+      "zh": "海边的小岛。灾难开始后，地下室和露台直接就能用。",
+      "text": "Остров у моря. Подвал и терраса открыты сразу, как только начнётся катастрофа."
+    }
+  }
+}

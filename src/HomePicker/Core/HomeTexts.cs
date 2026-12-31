@@ -1,12 +1,11 @@
 using System.Collections.Generic;
 using ExiledToolkit.Kit;
 
-namespace HomePicker.Core;
+// The key the game asks for, the mod's own key for the line, and what a run in a picked home shows instead. A tuple, so
+// TextsCheck finds the phrase in it.
+using HomeText = (string GameKey, string Key, ExiledToolkit.Kit.Phrase Phrase);
 
-/// <summary>One of the game's lines, and what a run in a picked home shows instead.</summary>
-/// <param name="GameKey">The key the game asks for.</param>
-/// <param name="Key">The mod's own key for the line.</param>
-public sealed record HomeText(string GameKey, string Key, Phrase Phrase);
+namespace HomePicker.Core;
 
 /// <summary>
 /// The game has its own lines for the lighthouse, written for the challenge. The ones about the broken signal station

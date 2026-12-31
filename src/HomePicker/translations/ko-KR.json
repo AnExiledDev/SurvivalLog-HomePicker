@@ -1,0 +1,264 @@
+{
+  "format": 1,
+  "language": "ko-KR",
+  "name": "한국어",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "HomePicker.config.Uninstall.UninstallPrep": {
+      "en": "Gets your saves ready for removing this mod. Turn it on, load each save where you live in a picked home, save it, quit the game, then remove the mod. A save at the lighthouse then loads as the lighthouse challenge. A save in another survivor's home goes on as that survivor. Traps you set at the lighthouse go back to your bag, so don't set new ones after that. Turn it off again to keep playing with the mod: the next save puts everything back. Off by default.",
+      "zh": "卸载本模组前用来处理存档。开启后，逐个读取住在所选住处的存档并保存，退出游戏，再删除模组。灯塔的存档之后会以灯塔挑战读取；住在其他幸存者家里的存档，之后会变成那位幸存者的存档。灯塔里布置的陷阱会退回背包，请不要再重新布置。想继续使用模组就把它关掉，下一次保存会全部恢复。默认关闭。",
+      "text": "이 모드를 제거하기 전에 세이브를 준비합니다. 이 설정을 켜고, 고른 집에서 사는 세이브를 하나씩 불러와 저장한 뒤, 게임을 종료하고 모드를 제거하세요. 그러면 등대에 사는 세이브는 등대 챌린지로 불러와집니다. 다른 생존자의 집에 사는 세이브는 그 생존자로 이어집니다. 등대에 설치한 함정은 가방으로 돌아오니, 그 뒤에는 새로 설치하지 마세요. 모드를 계속 쓰려면 다시 끄세요. 다음에 저장할 때 모두 원래대로 돌아옵니다. 기본값은 꺼짐입니다."
+    },
+    "HomePicker.about.Name": {
+      "en": "Home Picker",
+      "zh": "选择住处",
+      "text": "Home Picker"
+    },
+    "HomePicker.about.Description": {
+      "en": "Pick a survivor, then pick the home they live in: any of the four survivors' homes, or the lighthouse. Works in story and endless runs. It stays a normal run, with the normal events and quests and no challenge rules.",
+      "zh": "先选角色，再选住处：四名幸存者的家和灯塔都可以选。剧情模式和无尽模式都支持。仍然是普通存档，事件和任务照常出现，没有挑战规则。",
+      "text": "생존자를 고른 다음 살 집을 고르세요. 네 생존자의 집이나 등대 중에서 고를 수 있습니다. 스토리와 무한 모드에서 모두 됩니다. 평소와 같은 이벤트와 퀘스트가 나오는 일반 플레이이고, 챌린지 규칙은 없습니다."
+    },
+    "HomePicker.CopyTexts.Label": {
+      "en": "{0} · {1}",
+      "zh": "{0} · {1}",
+      "text": "{0} · {1}"
+    },
+    "HomePicker.HomeTexts.MorningSky": {
+      "en": "You've picked up a new habit: first thing every morning, you check the sky and the sea. You need to know what this house is up against today.",
+      "zh": "你养成了个新习惯：每天早上先看一眼窗外的天色和海面。得提前知道，今天这屋子要对付什么。",
+      "text": "새로운 습관이 생겼습니다. 매일 아침 가장 먼저 하늘과 바다를 살핍니다. 오늘 이 집이 무엇에 맞서야 하는지 알아야 하니까요."
+    },
+    "HomePicker.HomeTexts.LastLight": {
+      "en": "Looking out the window, there isn't a single light left on the far shore. Yours is the only one still lit.",
+      "zh": "从窗户望出去，对岸一盏灯都没有了，只有你这儿还亮着。",
+      "text": "창밖을 보니 건너편 해안에는 불빛이 하나도 남아 있지 않습니다. 아직 켜져 있는 건 당신의 불빛뿐입니다."
+    },
+    "HomePicker.HomeTexts.LastPlace": {
+      "en": "The last place worth going fell off the map last week. Now there's only this island.",
+      "zh": "地图上最后一个还能去的地方，上周也没了。现在只剩这座岛。",
+      "text": "갈 만한 마지막 장소도 지난주에 지도에서 사라졌습니다. 이제 남은 건 이 섬뿐입니다."
+    },
+    "HomePicker.HomeTexts.Lines.ConstantText_Text_UI_AwakeTips_E0": {
+      "en": "You wake to the sound of waves. The calendar says it's that day again. In a few hours, everything goes wrong across the water.\nThis time you didn't stay in the city. You moved out to the island early, into the house below the lighthouse.\nStock up while you can still get into the city.",
+      "zh": "你醒过来，先听见浪声。日历停在这一天，再过几个小时，对岸就会出事。\n这次你没留在城里，提前搬到了岛上，住在灯塔下面的屋子里。\n趁还能进城，把东西备齐。",
+      "text": "파도 소리에 눈을 뜹니다. 달력은 또 그날을 가리킵니다. 몇 시간 뒤면 바다 건너에서 모든 게 잘못됩니다.\n이번에는 도시에 남지 않았습니다. 일찌감치 섬으로 옮겨 와 등대 아래 집에서 지냅니다.\n아직 도시에 들어갈 수 있을 때 물자를 모아 두세요."
+    },
+    "HomePicker.HomeTexts.Lines.ConstantText_Text_UI_AwakeTips_E0_2": {
+      "en": "You wake to the sound of waves. The calendar says it's that day again. In a few hours, everything goes wrong across the water.\nThis time you didn't stay in the city. You moved out to the island early. The seeds you never got to plant last time are going in the ground.\nStock up while you can still get into the city.",
+      "zh": "你醒过来，先听见浪声。日历停在这一天，再过几个小时，对岸就会出事。\n这次你没留在城里，提前搬到了岛上。上次没来得及种下去的种子，这次要种下去。\n趁还能进城，把东西备齐。",
+      "text": "파도 소리에 눈을 뜹니다. 달력은 또 그날을 가리킵니다. 몇 시간 뒤면 바다 건너에서 모든 게 잘못됩니다.\n이번에는 도시에 남지 않았습니다. 일찌감치 섬으로 옮겨 왔습니다. 지난번에 심지 못한 씨앗을 이번에는 꼭 심을 겁니다.\n아직 도시에 들어갈 수 있을 때 물자를 모아 두세요."
+    },
+    "HomePicker.HomeTexts.Lines.ConstantText_Text_UI_AwakeTips_E0_3": {
+      "en": "You wake to the sound of waves. The calendar says it's that day again. In a few hours, everything goes wrong across the water.\nThis time you didn't stay in the city. You moved out to the island early. The house below the tower has room, so you can haul stock back one trip at a time.\nStock up while you can still get into the city.",
+      "zh": "你醒过来，先听见浪声。日历停在这一天，再过几个小时，对岸就会出事。\n这次你没留在城里，提前搬到了岛上。塔下的屋子不小，货可以一趟一趟运回来。\n趁还能进城，把东西备齐。",
+      "text": "파도 소리에 눈을 뜹니다. 달력은 또 그날을 가리킵니다. 몇 시간 뒤면 바다 건너에서 모든 게 잘못됩니다.\n이번에는 도시에 남지 않았습니다. 일찌감치 섬으로 옮겨 왔습니다. 탑 아래 집은 넉넉해서 물자를 조금씩 실어 나를 수 있습니다.\n아직 도시에 들어갈 수 있을 때 물자를 모아 두세요."
+    },
+    "HomePicker.HomeTexts.Lines.BlackScreen_Voice_4802": {
+      "en": "The lighthouse lamp flickers a few times and goes out.",
+      "zh": "塔灯闪了几下就灭了。",
+      "text": "등대의 불빛이 몇 번 깜빡이더니 꺼집니다."
+    },
+    "HomePicker.HomeTexts.Lines.BlackScreen_Voice_4805": {
+      "en": "This island is home now. There's work to do at first light.",
+      "zh": "从今天起，这座岛就是家了。天一亮就得忙起来。",
+      "text": "이제 이 섬이 집이다. 날이 밝으면 할 일이 많다."
+    },
+    "HomePicker.HomeTexts.Lines.BlackScreen_Voice_30105": {
+      "en": "This isn't the warehouse. It's the house below the lighthouse. The calendar on the wall... the disaster, hasn't happened yet?",
+      "zh": "这里不是仓库，是灯塔下面的屋子。墙上的日历……灾变，还没发生？",
+      "text": "여긴 창고가 아니야. 등대 아래 집이잖아. 벽에 걸린 달력... 재난이 아직 일어나지 않은 건가?"
+    },
+    "HomePicker.HomeTexts.Lines.BlackScreen_Voice_31106": {
+      "en": "I remember now... I remember everything. This time, I'm going to make this island an iron fortress.",
+      "zh": "我记得了……全都记得。这一次，我要把这座岛备成铁桶。",
+      "text": "이제 기억나... 전부 기억나. 이번에는 이 섬을 철옹성으로 만들겠어."
+    },
+    "HomePicker.HomeTexts.Lines.BlackScreen_Voice_40104": {
+      "en": "There's an old lighthouse on the island across the water. It's been empty for years. Thick walls, a yard, and the sea on every side.",
+      "zh": "对岸的岛上有座旧灯塔，空了好些年。墙厚，有院子，四面都是海。",
+      "text": "바다 건너 섬에 낡은 등대가 있어. 몇 년째 비어 있지. 벽은 두껍고, 마당도 있고, 사방이 바다야."
+    },
+    "HomePicker.HomeTexts.Lines.BlackScreen_Voice_40111": {
+      "en": "In times of danger, you want water between you and the city.",
+      "zh": "人在危险的时候，总想和城里隔着一片水。",
+      "text": "위험할 때는 도시와의 사이에 바다가 있었으면 하는 법이지."
+    },
+    "HomePicker.HomeTexts.Lines.BlackScreen_Voice_40112": {
+      "en": "The old lighthouse on the island...",
+      "zh": "岛上的旧灯塔……",
+      "text": "섬에 있는 낡은 등대..."
+    },
+    "HomePicker.HomeTexts.Lines.Event_EventDes_48021": {
+      "en": "You've picked up a new habit: first thing every morning, you check the sky and the sea. You need to know what this house is up against today.",
+      "zh": "你养成了个新习惯：每天早上先看一眼窗外的天色和海面。得提前知道，今天这屋子要对付什么。",
+      "text": "새로운 습관이 생겼습니다. 매일 아침 가장 먼저 하늘과 바다를 살핍니다. 오늘 이 집이 무엇에 맞서야 하는지 알아야 하니까요."
+    },
+    "HomePicker.HomeTexts.Lines.Event_EventDesTaskEnd_48021": {
+      "en": "You've picked up a new habit: first thing every morning, you check the sky and the sea. You need to know what this house is up against today.",
+      "zh": "你养成了个新习惯：每天早上先看一眼窗外的天色和海面。得提前知道，今天这屋子要对付什么。",
+      "text": "새로운 습관이 생겼습니다. 매일 아침 가장 먼저 하늘과 바다를 살핍니다. 오늘 이 집이 무엇에 맞서야 하는지 알아야 하니까요."
+    },
+    "HomePicker.HomeTexts.Lines.Event_EventDes_48024": {
+      "en": "Looking out the window, there isn't a single light left on the far shore. Yours is the only one still lit.",
+      "zh": "从窗户望出去，对岸一盏灯都没有了，只有你这儿还亮着。",
+      "text": "창밖을 보니 건너편 해안에는 불빛이 하나도 남아 있지 않습니다. 아직 켜져 있는 건 당신의 불빛뿐입니다."
+    },
+    "HomePicker.HomeTexts.Lines.Event_EventDesTaskEnd_48024": {
+      "en": "Looking out the window, there isn't a single light left on the far shore. Yours is the only one still lit.",
+      "zh": "从窗户望出去，对岸一盏灯都没有了，只有你这儿还亮着。",
+      "text": "창밖을 보니 건너편 해안에는 불빛이 하나도 남아 있지 않습니다. 아직 켜져 있는 건 당신의 불빛뿐입니다."
+    },
+    "HomePicker.HomeTexts.Lines.Event_Info_48024": {
+      "en": "There isn't a single light left on the far shore. Yours is the only one still lit.",
+      "zh": "对岸一盏灯都没有了，只有你这儿还亮着。",
+      "text": "건너편 해안에는 불빛이 하나도 남아 있지 않습니다. 아직 켜져 있는 건 당신의 불빛뿐입니다."
+    },
+    "HomePicker.HomeTexts.Lines.Event_Name_48031": {
+      "en": "Endless: Only This Island",
+      "zh": "无尽·只剩这座岛",
+      "text": "무한 모드: 남은 건 이 섬뿐"
+    },
+    "HomePicker.HomeTexts.Lines.Event_EventDes_48031": {
+      "en": "The last place worth going fell off the map last week. Now there's only this island.",
+      "zh": "地图上最后一个还能去的地方，上周也没了。现在只剩这座岛。",
+      "text": "갈 만한 마지막 장소도 지난주에 지도에서 사라졌습니다. 이제 남은 건 이 섬뿐입니다."
+    },
+    "HomePicker.HomeTexts.Lines.Event_EventDesTaskEnd_48031": {
+      "en": "The last place worth going fell off the map last week. Now there's only this island.",
+      "zh": "地图上最后一个还能去的地方，上周也没了。现在只剩这座岛。",
+      "text": "갈 만한 마지막 장소도 지난주에 지도에서 사라졌습니다. 이제 남은 건 이 섬뿐입니다."
+    },
+    "HomePicker.HomeTexts.WarehouseQuests.Event_EventDes_61201": {
+      "en": "The key to the cold storage door hangs on the driver's key ring. He never carried it on him, he stuffed it under the driver's seat. On the day of the disaster, someone drove the truck away. It was running the supermarket route and never came back, taking the key with it. The truck is probably still parked in the loading area. Go find the key.",
+      "zh": "冷库门的钥匙挂在司机那串钥匙上。他从不揣在身上，总塞在驾驶座底下。灾难那天车让人开走了，跑的是超市那条线，就没再回来，钥匙也跟着走了。货车多半还停在卸货区。去把钥匙找回来。",
+      "text": "냉동 창고 문 열쇠는 운전기사의 열쇠 꾸러미에 달려 있습니다. 그는 열쇠를 몸에 지니지 않고 늘 운전석 밑에 쑤셔 넣어 두었습니다. 재난이 일어난 날, 누군가 그 트럭을 몰고 갔습니다. 슈퍼마켓 노선을 돌던 트럭은 돌아오지 않았고 열쇠도 함께 사라졌습니다. 트럭은 아마 아직 하역장에 세워져 있을 겁니다. 가서 열쇠를 찾으세요."
+    },
+    "HomePicker.HomeTexts.WarehouseQuests.Event_EventDesTaskEnd_61201": {
+      "en": "The truck is parked at the very back of the loading dock, the touched-up paint on its fender still visible. The cab door isn't locked, and the key ring is under the seat. The cold storage key is easy to recognize, its plastic tag is worn white. You take it off and put it in your pocket. Now you can open the cold storage when you get back to the warehouse.",
+      "zh": "车就停在卸货区最里面，挡泥板上还看得出补过漆的痕迹。驾驶室的门没锁，钥匙串就在座椅底下，冷库那把最好认，塑料牌都磨白了。你把它摘下来揣进口袋，回仓库就能开冷库了。",
+      "text": "트럭은 하역장 맨 안쪽에 세워져 있고, 흙받기에는 덧칠한 자국이 아직 보입니다. 운전석 문은 잠겨 있지 않고 열쇠 꾸러미는 좌석 밑에 있습니다. 냉동 창고 열쇠는 알아보기 쉽습니다. 플라스틱 꼬리표가 하얗게 닳았으니까요. 열쇠를 빼서 주머니에 넣습니다. 이제 창고로 돌아가면 냉동 창고를 열 수 있습니다."
+    },
+    "HomePicker.HomeTexts.WarehouseQuests.Event_EventDes_61202": {
+      "en": "The cold storage door in the back room of the warehouse is locked tight. After the power outage, the access card on the hook became Waste Plastic. The spare key is probably still in that refrigerated truck outside the supermarket. Go look for it and open the cold storage door.",
+      "zh": "仓库里间的冷库门锁得死死的，停电后挂在墙上的通行卡成了废塑料。备用钥匙多半还留在超市外那辆冷藏货车里，去找找看，把冷库门打开。",
+      "text": "창고 안쪽 방의 냉동 창고 문이 굳게 잠겨 있습니다. 정전된 뒤로 고리에 걸린 출입 카드는 폐플라스틱이 되었습니다. 예비 열쇠는 아마 슈퍼마켓 밖에 있는 그 냉동 트럭에 아직 있을 겁니다. 가서 찾아보고 냉동 창고 문을 여세요."
+    },
+    "HomePicker.HomeTexts.WarehouseQuests.Event_EventDesTaskEnd_61202": {
+      "en": "The cold storage door slowly gives way. The cold air has long since dissipated, but the items on the shelves are all still there. You take inventory, shelf by shelf. This entire \"stock\" is now yours. Every item you stockpile from now on is another layer of security.",
+      "zh": "冷库门缓缓让开，冷气早就散尽了，架子上的东西倒还都在。你一层一层地清点过去，这批「库存」，现在全归你了。往后囤下的每一件，都是往铁桶里再添的一分底气。",
+      "text": "냉동 창고 문이 천천히 열립니다. 냉기는 오래전에 사라졌지만 선반 위의 물건은 모두 그대로입니다. 선반을 하나씩 살피며 재고를 확인합니다. 이 \"재고\"는 이제 전부 당신 것입니다. 앞으로 쌓아 두는 물건 하나하나가 당신을 더 안전하게 해 줄 겁니다."
+    },
+    "HomePicker.HomeTexts.WarehouseQuests.Event_EventDes_61210": {
+      "en": "Once the power died, the garage roller door became dead weight. It only lifts with the manual lock key. According to the delivery log, the last run went to the hospital on the east side, and the key was left in the duty room safe there. Nobody ever went back for it. The hospital is accessible now. Go get it.",
+      "zh": "车库那道卷帘门断电后就成了死物，得靠手动锁的钥匙才能抬起来。照送货记录上写的，最后一趟货送去了城东医院，钥匙就留在那边值班室的保险柜里，再没人回去取过。医院现在能进了，去把它取回来。",
+      "text": "전기가 끊기자 차고의 셔터문은 꿈쩍도 하지 않게 되었습니다. 수동 잠금 열쇠가 있어야만 들어 올릴 수 있습니다. 배송 기록에 따르면 마지막 배송지는 동쪽 병원이었고, 열쇠는 그곳 당직실 금고에 남겨졌습니다. 그 뒤로 아무도 찾으러 가지 않았습니다. 이제 병원에 들어갈 수 있습니다. 가서 가져오세요."
+    },
+    "HomePicker.HomeTexts.WarehouseQuests.Event_EventDesTaskEnd_61210": {
+      "en": "The safe door hangs half open; the lock was pried long ago, and nothing left inside was worth taking. The garage key is still in the innermost slot, the marker writing on the red plastic tag faded almost past reading.",
+      "zh": "保险柜的门虚掩着，锁早被人撬过，里面剩下的东西没人看得上。车库的钥匙还在最里侧那格，红塑料圈上用记号笔写的字已经淡得快看不清了。",
+      "text": "금고 문은 반쯤 열려 있습니다. 자물쇠는 오래전에 누가 뜯었고, 안에는 가져갈 만한 것이 남아 있지 않습니다. 차고 열쇠는 아직 맨 안쪽 칸에 있고, 빨간 플라스틱 꼬리표에 매직으로 쓴 글씨는 거의 읽을 수 없을 만큼 바랬습니다."
+    },
+    "HomePicker.HomeTexts.WarehouseQuests.Event_EventDes_48140": {
+      "en": "The cold storage door in the warehouse's inner section is locked tight. After the power outage, the access card on the hook became Waste Plastic. The lock is a simple one, though, and a key for it can be made. Head to the Workbench, make one yourself, and get that cold storage door open.",
+      "zh": "仓库里间的冷库门锁得死死的，停电后挂在墙上的通行卡成了废塑料。好在那把锁构造简单，钥匙自己就能做。去工作台做一把，把冷库门打开。",
+      "text": "창고 안쪽의 냉동 창고 문이 굳게 잠겨 있습니다. 정전된 뒤로 고리에 걸린 출입 카드는 폐플라스틱이 되었습니다. 다행히 자물쇠가 단순해서 열쇠를 만들 수 있습니다. 작업대로 가서 직접 하나 만들고 냉동 창고 문을 여세요."
+    },
+    "HomePicker.NameTexts.WageSlave": {
+      "en": "Wage Slave's home",
+      "zh": "打工仔的家",
+      "text": "직장인의 집"
+    },
+    "HomePicker.NameTexts.Student": {
+      "en": "Student's home",
+      "zh": "大学生的家",
+      "text": "대학생의 집"
+    },
+    "HomePicker.NameTexts.Warehouse": {
+      "en": "Warehouse",
+      "zh": "仓库",
+      "text": "창고"
+    },
+    "HomePicker.NameTexts.Barracks": {
+      "en": "Veteran's barracks",
+      "zh": "退伍军人的营房",
+      "text": "퇴역 군인의 막사"
+    },
+    "HomePicker.NameTexts.Lighthouse": {
+      "en": "Lighthouse",
+      "zh": "灯塔",
+      "text": "등대"
+    },
+    "HomePicker.PageTexts.Lines.title": {
+      "en": "Pick a home",
+      "zh": "选择住处",
+      "text": "집 고르기"
+    },
+    "HomePicker.PageTexts.Lines.own": {
+      "en": "Own home",
+      "zh": "自己家",
+      "text": "자기 집"
+    },
+    "HomePicker.PageTexts.Lines.back": {
+      "en": "Back",
+      "zh": "返回",
+      "text": "뒤로"
+    },
+    "HomePicker.PageTexts.Lines.start": {
+      "en": "Start",
+      "zh": "开始生存",
+      "text": "시작"
+    },
+    "HomePicker.PageTexts.Lines.name1": {
+      "en": "Wage Slave's home",
+      "zh": "打工仔的家",
+      "text": "직장인의 집"
+    },
+    "HomePicker.PageTexts.Lines.name2": {
+      "en": "Student's home",
+      "zh": "大学生的家",
+      "text": "대학생의 집"
+    },
+    "HomePicker.PageTexts.Lines.name3": {
+      "en": "Warehouse",
+      "zh": "仓库",
+      "text": "창고"
+    },
+    "HomePicker.PageTexts.Lines.name4": {
+      "en": "Veteran's barracks",
+      "zh": "退伍军人的营房",
+      "text": "퇴역 군인의 막사"
+    },
+    "HomePicker.PageTexts.Lines.name101": {
+      "en": "Lighthouse",
+      "zh": "灯塔",
+      "text": "등대"
+    },
+    "HomePicker.PageTexts.Lines.about1": {
+      "en": "A rented house. Repair the stairs, clear the basement and fence the yard to get more room.",
+      "zh": "租来的小屋。修好楼梯、清出地下室、围起院子，就能多出不少地方。",
+      "text": "세 들어 사는 집입니다. 계단을 고치고, 지하실을 치우고, 마당에 울타리를 치면 공간이 넓어집니다."
+    },
+    "HomePicker.PageTexts.Lines.about2": {
+      "en": "A house with an upstairs terrace. Repair the stairs, clear the basement and fence the yard to get more room.",
+      "zh": "楼上带露台的房子。修好楼梯、清出地下室、围起院子，就能多出不少地方。",
+      "text": "위층에 테라스가 있는 집입니다. 계단을 고치고, 지하실을 치우고, 마당에 울타리를 치면 공간이 넓어집니다."
+    },
+    "HomePicker.PageTexts.Lines.about3": {
+      "en": "One big hall. The cold storage, huts and garage open with keys. The west yard takes materials.",
+      "zh": "一整间大厂房。冷库、小屋和车库要用钥匙打开，西边院子要交材料改造。",
+      "text": "커다란 홀 하나로 된 건물입니다. 냉동 창고, 곁방, 차고는 열쇠로 엽니다. 서쪽 마당을 열려면 재료가 필요합니다."
+    },
+    "HomePicker.PageTexts.Lines.about4": {
+      "en": "Barracks with an open second floor. The parade ground outside can be cleared for more room.",
+      "zh": "二楼一开始就能用。外面的操场清空后还能多出一块地方。",
+      "text": "2층이 처음부터 열려 있는 막사입니다. 바깥 연병장을 치우면 공간이 더 생깁니다."
+    },
+    "HomePicker.PageTexts.Lines.about101": {
+      "en": "An island by the sea. The basement and the terrace are open once the disaster starts.",
+      "zh": "海边的小岛。灾难开始后，地下室和露台直接就能用。",
+      "text": "바닷가의 섬입니다. 재난이 시작되면 지하실과 테라스가 바로 열려 있습니다."
+    }
+  }
+}

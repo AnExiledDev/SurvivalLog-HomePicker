@@ -1,8 +1,12 @@
 Name: Home Picker
-Summary: Pick your survivor, then pick the home they live in: any of the four survivors' homes or the lighthouse, in story or endless mode. It stays a normal run with the usual events, quests and endings, and the lighthouse has no 50 day goal. Your survivor brings the furniture their events need. Needs Exiled's Toolkit.
+Summary: Pick your survivor, then pick the home they live in: any of the four survivors' homes or the lighthouse, in story or endless mode. It stays a normal run with the usual events, quests and endings, and the lighthouse has no 50 day goal. It's an alpha, so back up your saves. Needs Exiled's Toolkit.
 
 Description (BBCode):
 [center][img]https://sldb.core-directive.com/media/save/3-remove-with-care.png[/img][/center]
+
+[center][img]https://sldb.core-directive.com/media/notice/alpha.png[/img][/center]
+
+[b]Home Picker is an alpha.[/b] You can play in every home, but some things can still be wrong, like furniture in an odd spot or an event that doesn't fit the house. Back up your saves before you start, and please tell me what you find.
 
 In Survival Log each survivor always lives in their own home, and the lighthouse is only for its challenge. With Home Picker the Veteran can move into the Warehouse, the Student can live at the lighthouse, and the run stays a normal run.
 
@@ -18,6 +22,8 @@ In Survival Log each survivor always lives in their own home, and the lighthouse
 [*][b]Trap spots at the lighthouse[/b]: the game has none there. The mod adds 23, indoors, in the yard, on the terrace and in the basement.[/*]
 [/list]
 Your other saves and the lighthouse challenge don't change. When the countdown of an endless run ends, the game keeps a copy you can start again from. Each home has its own copies, labeled with its name, so they never replace the ones from the survivor's own home.
+
+Works in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations. The game has no French pack, so to get French, pick it in the Toolkit's Language setting. Spanish needs Exiled's Toolkit 0.53.1 or newer.
 
 [size=5]Known issues[/size]
 [list]
@@ -74,6 +80,8 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-HomePicke
 [line]
 [size=5]简体中文[/size]
 
+[b]Home Picker 目前是早期测试版。[/b]每个住处都能玩，但可能还有问题，例如家具摆放的位置不对，或者事件和房子对不上。开始之前请先备份存档，发现问题请告诉我。
+
 在 Survival Log 里，每位幸存者只能住自己的家，灯塔也只有挑战才能住。有了 Home Picker，退伍军人可以搬进仓库，大学生可以住在灯塔，玩的仍是普通的一局。
 
 [size=5]主要功能[/size]
@@ -88,6 +96,8 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-HomePicke
 [*][b]灯塔的陷阱位置[/b]：游戏在灯塔没有陷阱位置，模组加了 23 个，分布在室内、院子、露台和地下室。[/*]
 [/list]
 你的其他存档和灯塔挑战都不受影响。无尽模式的倒计时结束时，游戏会留一份可以重新开始的记录。每个住处的记录单独保存，标着住处的名字，不会覆盖自己家的记录。
+
+支持英文、中文、韩文、日文、俄文、法文和西班牙文。韩文、日文、俄文、法文和西班牙文是机器翻译。游戏没有法语翻译包，想用法语请在 Toolkit 的「Language」设置中选择。西班牙文需要 Exiled's Toolkit 0.53.1 或更高版本。
 
 [size=5]已知问题[/size]
 [list]

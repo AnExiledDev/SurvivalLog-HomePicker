@@ -2,6 +2,8 @@
 
 Pick your survivor, then pick the home they live in: any of the four survivors' homes or the lighthouse. It works in story and endless mode.
 
+**Home Picker is an alpha.** You can play in every home, but some things can still be wrong, like furniture in an odd spot or an event that doesn't fit the house. Back up your saves before you start, and please tell me what you find.
+
 In Survival Log each survivor always lives in their own home, and the lighthouse is only for its challenge. With Home Picker the Veteran can move into the Warehouse, the Student can live at the lighthouse, and the run stays a normal run.
 
 ## Features
@@ -16,6 +18,8 @@ In Survival Log each survivor always lives in their own home, and the lighthouse
 - **Trap spots at the lighthouse**: the game has none there. The mod adds 23, indoors, in the yard, on the terrace and in the basement.
 
 Your other saves and the lighthouse challenge don't change. When the countdown of an endless run ends, the game keeps a copy you can start again from. Each home has its own copies, labeled with its name, so they never replace the ones from the survivor's own home.
+
+Works in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting. Spanish needs Exiled's Toolkit 0.53.1 or newer.
 
 ## Known issues and limits
 
